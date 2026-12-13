@@ -2,13 +2,13 @@
 
 Monash University 硕士在读　/　求职方向 **Forward Deployed Engineer**
 
-[试用中文工作台](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/)　·　[读项目故事](https://qjia0033-dev.github.io/newsroom-ai-portfolio/)　·　[看技术实测](https://github.com/qjia0033-dev/newsroom-ai-portfolio/blob/main/ENGINEERING.md)　·　[下载项目介绍 PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
+[试用工作台](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/) · [项目故事](https://qjia0033-dev.github.io/newsroom-ai-portfolio/) · [技术实测](https://github.com/qjia0033-dev/newsroom-ai-portfolio/blob/main/ENGINEERING.md) · [PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
 
 ## Newsroom AI　编辑部工作台
 
 **“槟城家具商明年再开 12 家店。”这个标题能发吗？**
 
-这 12 家店在第三季度已经开了。至于明年，来稿只说了「计划扩张」。我做了一个审稿台，让编辑在签发前能直接对照原文，改掉这类看似可信的错误。
+12 家店第三季度就开了。至于明年，来稿只说「计划扩张」。我把原文放在稿件旁边，让编辑签发前能对照着改。
 
 <a href="https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/">
   <picture>
