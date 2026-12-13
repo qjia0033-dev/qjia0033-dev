@@ -8,9 +8,9 @@
 
 项目答辩时，我给马来西亚商业媒体 Business Media International（BMI）演示了用 Make.com 搭的采编原型。客户提到，编辑还需要一个筛选器。
 
-课后我用 React、FastAPI 和 LangGraph 独立开发了这版工作台。点开下图，就能从 10 篇示例来稿里筛出《槟城商业通讯》还没改写的 3 篇。
+课后我用 React、FastAPI 和 LangGraph 独立开发了这版工作台。点开下图，可以从 10 篇虚构来稿中筛出《槟城商业通讯》还没改写的 3 篇。
 
-[五轮改写测试](https://qjia0033-dev.github.io/newsroom-ai-portfolio/#results)　我在本地用 DeepSeek 跑了同一组 30 篇英文财经稿。每轮一次改写就送审的有 **25、25、30、30、29 篇**。
+[五轮改写测试](https://qjia0033-dev.github.io/newsroom-ai-portfolio/#results)　我在本地用 DeepSeek 反复测试同一组 [30 篇真实财经新闻](https://github.com/qjia0033-dev/editer/blob/main/docs/bmi/evaluation-report.md)。一次改写就送审的篇数依次是 **25、25、30、30、29**。
 
 [双窗口审稿](https://github.com/qjia0033-dev/newsroom-ai-portfolio/blob/main/ENGINEERING.md)　我在一个窗口把 12 家改成了 120 家。另一个窗口还显示旧标题，点「通过」时被拦下了。
 
@@ -21,7 +21,7 @@
   </picture>
 </a>
 
-<sub>线上演示用的是虚构来稿和预设建议，不调用模型。</sub>
+<sub>线上演示使用预设建议，不调用模型。</sub>
 
 ## 选稿计时
 
