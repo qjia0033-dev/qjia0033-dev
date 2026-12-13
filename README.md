@@ -4,9 +4,9 @@
 
 ## Newsroom AI
 
-我和同学给马来西亚商业媒体 Business Media International 做了这个课程项目。答辩时，我向客户演示了自己用 Make.com 搭的原型。客户提到，编辑还需要一个筛选器。
+项目答辩时，我给马来西亚商业媒体 Business Media International（BMI）演示了用 Make.com 搭的采编原型。客户提到，编辑还需要一个筛选器。
 
-课程结束后，我用 React、FastAPI 和 LangGraph 自己写了现在这版，把筛选器放进了「文章库」。比如，编辑想看看某家媒体还有哪些稿子没改写，选好来源，再选「未改写」就行。
+后来我用 React、FastAPI 和 LangGraph 独立开发了现在这版工作台，把筛选器放进了「文章库」。比如，想看某家媒体还有哪些稿子没改写，选好来源，再选「未改写」就行。
 
 [试用工作台](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/) · [源码](https://github.com/qjia0033-dev/editer) · [项目介绍](https://qjia0033-dev.github.io/newsroom-ai-portfolio/) · [PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
 
