@@ -6,7 +6,7 @@ Monash University 在读硕士，正在找 Forward Deployed Engineer 的工作�
 
 答辩时，马来西亚商业媒体 BMI 提到，**编辑要先筛稿，再决定把哪篇交给 AI。**
 
-## 10 篇来稿 → 筛出 3 篇 → 只改写 1 篇
+## 10篇来稿 → 筛出3篇 → 改写1篇
 
 **[试选一篇](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#filter)　·　[看项目](https://qjia0033-dev.github.io/newsroom-ai-portfolio/)　·　[源码](https://github.com/qjia0033-dev/editer)　·　[PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)**
 
@@ -25,7 +25,7 @@ Monash University 在读硕士，正在找 Forward Deployed Engineer 的工作�
 
 ### [五轮实测](https://qjia0033-dev.github.io/newsroom-ai-portfolio/#results)　25 → 25 → 30 → 30 → 29 篇
 
-我用同一组 30 篇真实财经新闻测试了五轮。上面是每轮一次改写就送审的篇数。
+同一组 30 篇真实财经新闻，每轮只改写一次就送审的篇数。
 
 ### [双窗口审稿](https://github.com/qjia0033-dev/newsroom-ai-portfolio/blob/main/ENGINEERING.md)　防止误签新版
 
