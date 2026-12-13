@@ -1,8 +1,8 @@
-# Newsroom AI · 同一篇稿，三种写法
+# 同一篇稿，三种写法
 
-我独立开发了这套采编工作台。RSS 收稿后，编辑选好要写的内容，AI 按绑定的风格起草。
+我独立开发了 **Newsroom AI**。编辑挑一篇 RSS 来稿，选好内容重点，AI 按绑定的风格起草。
 
-**[试着换一种写法 ↗](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write)**　·　[源码](https://github.com/qjia0033-dev/editer)　·　[项目故事](https://qjia0033-dev.github.io/newsroom-ai-portfolio/)　·　[5 页 PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
+**[试改一篇 ↗](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write)** · [源码](https://github.com/qjia0033-dev/editer) · [作品集](https://qjia0033-dev.github.io/newsroom-ai-portfolio/) · [PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
 
 <a href="https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write/faq">
   <picture>
