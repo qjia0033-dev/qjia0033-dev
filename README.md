@@ -1,6 +1,6 @@
 # 江倩 · Qian Jiang
 
-我 Monash University 在读硕士，正在找 Forward Deployed Engineer 的工作。
+Monash University 在读硕士，正在找 Forward Deployed Engineer 的工作。
 
 ## Newsroom AI · 编辑部工作台
 
