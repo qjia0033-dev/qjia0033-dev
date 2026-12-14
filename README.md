@@ -4,7 +4,7 @@
 
 我觉得最好用的其实是**风格匹配**。给 RSS 来源选好范文，就不用每次都跟 AI 解释一遍该怎么写了。
 
-**[试改一篇 ↗](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write)** · [源码](https://github.com/qjia0033-dev/editer) · [项目介绍](https://qjia0033-dev.github.io/newsroom-ai-portfolio/#case) · [两件作品](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/) · [PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
+**[对比三种写法 ↗](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write/compare)** · [用自己的稿子试试](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write/paste) · [源码](https://github.com/qjia0033-dev/editer) · [项目介绍](https://qjia0033-dev.github.io/newsroom-ai-portfolio/#case) · [两件作品](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/) · [PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
 
 <a href="https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write/faq">
   <picture>
