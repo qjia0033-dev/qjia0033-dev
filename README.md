@@ -1,6 +1,8 @@
-# 同一篇稿，三种写法
+# Newsroom AI
 
-我独立开发了 **Newsroom AI**。编辑挑一篇 RSS 来稿，选好内容重点，AI 按绑定的风格起草。
+答辩时，马来西亚媒体 BMI 提到，编辑想先挑稿，再让 AI 改写。结课后，我自己写了这套工作台。
+
+我觉得最好用的其实是**风格匹配**。给 RSS 来源选好范文，就不用每次都跟 AI 解释一遍该怎么写了。
 
 **[试改一篇 ↗](https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#write)** · [源码](https://github.com/qjia0033-dev/editer) · [作品集](https://qjia0033-dev.github.io/newsroom-ai-portfolio/) · [PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/Newsroom-AI.pdf)
 
@@ -13,4 +15,4 @@
   </picture>
 </a>
 
-我用 [React 做改写台](https://github.com/qjia0033-dev/editer/blob/main/frontend/src/pages/Pipeline.jsx#L317-L355)，用 [FastAPI 绑定来源和风格](https://github.com/qjia0033-dev/editer/blob/main/backend/app/routers/sources.py#L62-L76)，用 [LangGraph 找范文、写初稿](https://github.com/qjia0033-dev/editer/blob/main/backend/app/agents/editorial_graph.py#L136-L166)。
+[改写台 · React](https://github.com/qjia0033-dev/editer/blob/main/frontend/src/pages/Pipeline.jsx#L317-L355) · [来源设置 · FastAPI](https://github.com/qjia0033-dev/editer/blob/main/backend/app/routers/sources.py#L62-L76) · [范文匹配 · LangGraph](https://github.com/qjia0033-dev/editer/blob/main/backend/app/agents/editorial_graph.py#L136-L166)
