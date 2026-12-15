@@ -1,4 +1,4 @@
-**江倩　/　Qian Jiang**　 · 　[作品集](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/)　 · 　[AI 产品经理](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/pm.pdf)　 · 　[FDE](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/fde.pdf)
+[作品集](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/)　·　[AI 产品经理 PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/pm.pdf)　·　[FDE PDF](https://qjia0033-dev.github.io/newsroom-ai-portfolio/projects/fde.pdf)
 
 <p>
   <a href="https://qjia0033-dev.github.io/newsroom-ai-portfolio/demo/#figures"><picture><source media="(max-width: 660px)" srcset="profile-images/news-mobile.png"><img width="49%" src="profile-images/news.png" alt="Newsroom AI · 对照原文核对数字"></picture></a>
